@@ -395,15 +395,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@angular/core@npm:^19.2.17":
-  version: 19.2.17
-  resolution: "@angular/core@npm:19.2.17"
+"@angular/core@npm:^19.2.20":
+  version: 19.2.20
+  resolution: "@angular/core@npm:19.2.20"
   dependencies:
     tslib: "npm:^2.3.0"
   peerDependencies:
     rxjs: ^6.5.3 || ^7.4.0
     zone.js: ~0.15.0
-  checksum: 10/07a8f916552062c46414a99bb442e42740d955f376e8ddb9209ba241055c6bdea8e568d83a281a56e254763fe96361b28426dd5f9e1f1f4c18e971ab41b54fc3
+  checksum: 10/41b44d4bc5e4cad237c575336dc2c32780d2fdd9a6cf2dcbffd28adbcd05de729e922ded8748a4f699cba127783c2478d70cd568fc763d440d00f370a8a0cb06
   languageName: node
   linkType: hard
 
@@ -10183,7 +10183,7 @@ __metadata:
     "@angular/common": "npm:^19.2.17"
     "@angular/compiler": "npm:^19.2.17"
     "@angular/compiler-cli": "npm:^19.2.17"
-    "@angular/core": "npm:^19.2.17"
+    "@angular/core": "npm:^19.2.20"
     "@angular/forms": "npm:^19.2.17"
     "@angular/platform-browser": "npm:^19.2.17"
     "@angular/platform-browser-dynamic": "npm:^19.2.17"
@@ -13153,7 +13153,7 @@ __metadata:
     "@angular/common": "npm:^19.2.17"
     "@angular/compiler": "npm:^19.2.17"
     "@angular/compiler-cli": "npm:^19.2.17"
-    "@angular/core": "npm:^19.2.17"
+    "@angular/core": "npm:^19.2.20"
     "@angular/forms": "npm:^19.2.17"
     "@angular/platform-browser": "npm:^19.2.17"
     "@angular/platform-browser-dynamic": "npm:^19.2.17"
